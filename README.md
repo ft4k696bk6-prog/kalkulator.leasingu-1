@@ -4,6 +4,8 @@ Kalkulator Leasingu is a business calculator demo for Polish companies that need
 
 PL: Kalkulator ma charakter informacyjny. Nie jest ofertą finansową, a wyniki mogą różnić się od rzeczywistych propozycji leasingowych.
 
+[Opis projektu kalkulatora leasingu](https://bernecki.dev/case-studies/kalkulator-leasingu) w portfolio Kacpra Berneckiego.
+
 ## Live demo
 
 https://kalkulator-leasingu-1-desktop.vercel.app
